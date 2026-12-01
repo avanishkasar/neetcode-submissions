@@ -1,5 +1,0 @@
-# Practice commit 13
-# Topic: studied in-place vs extra space solutions
-
-pairs = [(3,'c'),(1,'a'),(2,'b')]
-print(sorted(pairs, key=lambda x: x[0]))

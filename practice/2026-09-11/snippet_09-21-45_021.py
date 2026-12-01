@@ -1,5 +1,0 @@
-# Practice commit 21
-# Topic: studied valid parentheses using stack
-
-nums = [1,2,3,4,5]
-print(list(filter(lambda x: x % 2 == 0, nums)))
